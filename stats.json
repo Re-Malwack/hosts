@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-02T01:08:14Z",
+  "generated_at": "2026-12-03T06:11:16Z",
   "profiles": [
     {
       "name": "lite",
-      "domains": 227202,
+      "domains": 226845,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/lite",
       "sources": [
         {
           "provider": "StevenBlack Unified hosts",
           "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
-          "count": 80585
+          "count": 80577
         },
         {
           "provider": "Hagezi Light hosts",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/light.txt",
-          "count": 153646
+          "count": 153365
         },
         {
           "provider": "Adguard Mobile Ads",
           "url": "https://raw.githubusercontent.com/r-a-y/mobile-hosts/refs/heads/master/AdguardMobileAds.txt",
-          "count": 937
+          "count": 940
         },
         {
           "provider": "Adguard Mobile Spyware",
@@ -30,18 +30,18 @@
     },
     {
       "name": "balanced",
-      "domains": 693214,
+      "domains": 693073,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/balanced",
       "sources": [
         {
           "provider": "StevenBlack Unified hosts",
           "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
-          "count": 80585
+          "count": 80577
         },
         {
           "provider": "Hagezi Multi-Normal hosts",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/multi.txt",
-          "count": 381578
+          "count": 381534
         },
         {
           "provider": "1Hosts Lite",
@@ -51,12 +51,12 @@
         {
           "provider": "Adguard DNS",
           "url": "https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardDNS.txt",
-          "count": 198217
+          "count": 198664
         },
         {
           "provider": "Adguard Mobile Ads",
           "url": "https://raw.githubusercontent.com/r-a-y/mobile-hosts/refs/heads/master/AdguardMobileAds.txt",
-          "count": 937
+          "count": 940
         },
         {
           "provider": "Adguard Mobile Spyware",
@@ -72,18 +72,18 @@
     },
     {
       "name": "default",
-      "domains": 920046,
+      "domains": 918693,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/default",
       "sources": [
         {
           "provider": "StevenBlack Unified hosts",
           "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
-          "count": 80585
+          "count": 80577
         },
         {
           "provider": "Hagezi Pro",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/pro.txt",
-          "count": 489601
+          "count": 487697
         },
         {
           "provider": "1Hosts Lite",
@@ -93,12 +93,12 @@
         {
           "provider": "Adguard DNS",
           "url": "https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardDNS.txt",
-          "count": 198217
+          "count": 198664
         },
         {
           "provider": "Adguard Mobile Ads",
           "url": "https://raw.githubusercontent.com/r-a-y/mobile-hosts/refs/heads/master/AdguardMobileAds.txt",
-          "count": 937
+          "count": 940
         },
         {
           "provider": "Adguard Mobile Spyware",
@@ -119,18 +119,18 @@
     },
     {
       "name": "aggressive",
-      "domains": 1068749,
+      "domains": 1067152,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/aggressive",
       "sources": [
         {
           "provider": "StevenBlack Unified hosts",
           "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
-          "count": 80585
+          "count": 80577
         },
         {
           "provider": "Hagezi Pro",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/pro.plus.txt",
-          "count": 539372
+          "count": 537181
         },
         {
           "provider": "1Hosts Lite",
@@ -140,12 +140,12 @@
         {
           "provider": "Adguard DNS",
           "url": "https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardDNS.txt",
-          "count": 198217
+          "count": 198664
         },
         {
           "provider": "Adguard Mobile Ads",
           "url": "https://raw.githubusercontent.com/r-a-y/mobile-hosts/refs/heads/master/AdguardMobileAds.txt",
-          "count": 937
+          "count": 940
         },
         {
           "provider": "Adguard Mobile Spyware",
@@ -231,35 +231,35 @@
     },
     {
       "name": "malware",
-      "domains": 1037549,
+      "domains": 1048096,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/blocklists/malware",
       "sources": [
         {
           "provider": "Hagezi Threat Intelligence Feed",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/tif.txt",
-          "count": 955267
+          "count": 965314
         },
         {
           "provider": "TweetFeed Blocklist",
           "url": "https://api.tweetfeed.live/v1/blocklist/hosts.txt",
-          "count": 2080
+          "count": 2139
         },
         {
           "provider": "Phishing Army (Anti-Phishing blocklist)",
           "url": "https://phishing.army/download/phishing-army-hosts.txt",
-          "count": 146980
+          "count": 146898
         }
       ]
     },
     {
       "name": "trackers",
-      "domains": 224898,
+      "domains": 224903,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/blocklists/trackers",
       "sources": [
         {
           "provider": "Adguard Tracking",
           "url": "https://raw.githubusercontent.com/r-a-y/mobile-hosts/refs/heads/master/AdguardTracking.txt",
-          "count": 123590
+          "count": 123595
         },
         {
           "provider": "BlocklistProject Tracking",
@@ -270,13 +270,13 @@
     },
     {
       "name": "trackers-xiaomi",
-      "domains": 224984,
+      "domains": 224989,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/blocklists/trackers-xiaomi",
       "sources": [
         {
           "provider": "Adguard Tracking",
           "url": "https://raw.githubusercontent.com/r-a-y/mobile-hosts/refs/heads/master/AdguardTracking.txt",
-          "count": 123590
+          "count": 123595
         },
         {
           "provider": "BlocklistProject Tracking",
@@ -292,13 +292,13 @@
     },
     {
       "name": "trackers-samsung",
-      "domains": 224901,
+      "domains": 224906,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/blocklists/trackers-samsung",
       "sources": [
         {
           "provider": "Adguard Tracking",
           "url": "https://raw.githubusercontent.com/r-a-y/mobile-hosts/refs/heads/master/AdguardTracking.txt",
-          "count": 123590
+          "count": 123595
         },
         {
           "provider": "BlocklistProject Tracking",
@@ -314,13 +314,13 @@
     },
     {
       "name": "trackers-oppo-realme",
-      "domains": 225522,
+      "domains": 225527,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/blocklists/trackers-oppo-realme",
       "sources": [
         {
           "provider": "Adguard Tracking",
           "url": "https://raw.githubusercontent.com/r-a-y/mobile-hosts/refs/heads/master/AdguardTracking.txt",
-          "count": 123590
+          "count": 123595
         },
         {
           "provider": "BlocklistProject Tracking",
@@ -336,13 +336,13 @@
     },
     {
       "name": "trackers-vivo",
-      "domains": 225190,
+      "domains": 225195,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/blocklists/trackers-vivo",
       "sources": [
         {
           "provider": "Adguard Tracking",
           "url": "https://raw.githubusercontent.com/r-a-y/mobile-hosts/refs/heads/master/AdguardTracking.txt",
-          "count": 123590
+          "count": 123595
         },
         {
           "provider": "BlocklistProject Tracking",
@@ -358,13 +358,13 @@
     },
     {
       "name": "trackers-huawei",
-      "domains": 224920,
+      "domains": 224925,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/blocklists/trackers-huawei",
       "sources": [
         {
           "provider": "Adguard Tracking",
           "url": "https://raw.githubusercontent.com/r-a-y/mobile-hosts/refs/heads/master/AdguardTracking.txt",
-          "count": 123590
+          "count": 123595
         },
         {
           "provider": "BlocklistProject Tracking",
