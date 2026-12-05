@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T20:17:00Z",
+  "generated_at": "2026-12-05T05:55:28Z",
   "profiles": [
     {
       "name": "lite",
-      "domains": 233411,
+      "domains": 233393,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/lite",
       "sources": [
         {
@@ -14,7 +14,7 @@
         {
           "provider": "Hagezi Light hosts",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/light.txt",
-          "count": 160114
+          "count": 160093
         },
         {
           "provider": "Adguard Mobile Ads",
@@ -30,7 +30,7 @@
     },
     {
       "name": "balanced",
-      "domains": 699422,
+      "domains": 698756,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/balanced",
       "sources": [
         {
@@ -41,7 +41,7 @@
         {
           "provider": "Hagezi Multi-Normal hosts",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/multi.txt",
-          "count": 388273
+          "count": 386910
         },
         {
           "provider": "1Hosts Lite",
@@ -72,7 +72,7 @@
     },
     {
       "name": "default",
-      "domains": 932680,
+      "domains": 931461,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/default",
       "sources": [
         {
@@ -83,7 +83,7 @@
         {
           "provider": "Hagezi Pro",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/pro.txt",
-          "count": 501599
+          "count": 499256
         },
         {
           "provider": "1Hosts Lite",
@@ -119,7 +119,7 @@
     },
     {
       "name": "aggressive",
-      "domains": 1081222,
+      "domains": 1079539,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/aggressive",
       "sources": [
         {
@@ -130,7 +130,7 @@
         {
           "provider": "Hagezi Pro",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/pro.plus.txt",
-          "count": 551151
+          "count": 548146
         },
         {
           "provider": "1Hosts Lite",
@@ -231,23 +231,23 @@
     },
     {
       "name": "malware",
-      "domains": 1023761,
+      "domains": 1027428,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/blocklists/malware",
       "sources": [
         {
           "provider": "Hagezi Threat Intelligence Feed",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/tif.txt",
-          "count": 939919
+          "count": 944421
         },
         {
           "provider": "TweetFeed Blocklist",
           "url": "https://api.tweetfeed.live/v1/blocklist/hosts.txt",
-          "count": 2445
+          "count": 2411
         },
         {
           "provider": "Phishing Army (Anti-Phishing blocklist)",
           "url": "https://phishing.army/download/phishing-army-hosts.txt",
-          "count": 146984
+          "count": 147020
         }
       ]
     },
@@ -286,7 +286,7 @@
         {
           "provider": "Hagezi Native Xiaomi",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/native.xiaomi.txt",
-          "count": 552
+          "count": 551
         }
       ]
     },
@@ -308,7 +308,7 @@
         {
           "provider": "Hagezi Native Samsung",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/native.samsung.txt",
-          "count": 261
+          "count": 260
         }
       ]
     },
@@ -336,7 +336,7 @@
     },
     {
       "name": "trackers-vivo",
-      "domains": 225148,
+      "domains": 225149,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/blocklists/trackers-vivo",
       "sources": [
         {
@@ -352,7 +352,7 @@
         {
           "provider": "Hagezi Native Vivo",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/native.vivo.txt",
-          "count": 308
+          "count": 309
         }
       ]
     },
