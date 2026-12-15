@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:11:41Z",
+  "generated_at": "2026-12-15T00:26:36Z",
   "profiles": [
     {
       "name": "aggressive",
@@ -231,18 +231,18 @@
     },
     {
       "name": "malware",
-      "domains": 1025713,
+      "domains": 1024543,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/blocklists/malware",
       "sources": [
         {
           "provider": "Hagezi Threat Intelligence Feed",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/tif.txt",
-          "count": 940871
+          "count": 939507
         },
         {
           "provider": "TweetFeed Blocklist",
           "url": "https://api.tweetfeed.live/v1/blocklist/hosts.txt",
-          "count": 2774
+          "count": 2775
         },
         {
           "provider": "Phishing Army (Anti-Phishing blocklist)",
