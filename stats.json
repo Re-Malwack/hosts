@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-17T21:46:05Z",
+  "generated_at": "2026-12-18T03:52:13Z",
   "profiles": [
     {
       "name": "aggressive",
-      "domains": 1061961,
+      "domains": 1061613,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/aggressive",
       "sources": [
         {
           "provider": "Hagezi Pro Plus",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/pro.plus.txt",
-          "count": 511776
+          "count": 511892
         },
         {
           "provider": "BlocklistProject - Ads",
@@ -34,7 +34,7 @@
         {
           "provider": "StevenBlack Unified hosts",
           "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
-          "count": 90722
+          "count": 91942
         },
         {
           "provider": "Rem01Gaming AdBlock",
@@ -55,13 +55,13 @@
     },
     {
       "name": "balanced",
-      "domains": 676420,
+      "domains": 677743,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/balanced",
       "sources": [
         {
           "provider": "Hagezi Multi-Normal hosts",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/multi.txt",
-          "count": 348758
+          "count": 348857
         },
         {
           "provider": "1Hosts Lite",
@@ -76,7 +76,7 @@
         {
           "provider": "StevenBlack Unified hosts",
           "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
-          "count": 90722
+          "count": 91942
         },
         {
           "provider": "Rem01Gaming AdBlock",
@@ -97,13 +97,13 @@
     },
     {
       "name": "default",
-      "domains": 916346,
+      "domains": 915992,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/default",
       "sources": [
         {
           "provider": "Hagezi Pro",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/pro.txt",
-          "count": 465835
+          "count": 465944
         },
         {
           "provider": "BlocklistProject - Ads",
@@ -123,7 +123,7 @@
         {
           "provider": "StevenBlack Unified hosts",
           "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
-          "count": 90722
+          "count": 91942
         },
         {
           "provider": "Rem01Gaming AdBlock",
@@ -144,18 +144,18 @@
     },
     {
       "name": "lite",
-      "domains": 242337,
+      "domains": 243559,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/lite",
       "sources": [
         {
           "provider": "Hagezi Light hosts",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/light.txt",
-          "count": 158970
+          "count": 158972
         },
         {
           "provider": "StevenBlack Unified hosts",
           "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
-          "count": 90722
+          "count": 91942
         },
         {
           "provider": "Adguard Mobile Spyware",
@@ -231,23 +231,23 @@
     },
     {
       "name": "malware",
-      "domains": 1013004,
+      "domains": 1017560,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/blocklists/malware",
       "sources": [
         {
           "provider": "Hagezi Threat Intelligence Feed",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/tif.txt",
-          "count": 926467
+          "count": 931128
         },
         {
           "provider": "TweetFeed Blocklist",
           "url": "https://api.tweetfeed.live/v1/blocklist/hosts.txt",
-          "count": 2777
+          "count": 2607
         },
         {
           "provider": "Phishing Army (Anti-Phishing blocklist)",
           "url": "https://phishing.army/download/phishing-army-hosts.txt",
-          "count": 151192
+          "count": 151106
         }
       ]
     },
