@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-18T17:29:35Z",
+  "generated_at": "2026-12-18T21:34:24Z",
   "profiles": [
     {
       "name": "aggressive",
-      "domains": 1061658,
+      "domains": 1061879,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/aggressive",
       "sources": [
         {
           "provider": "Hagezi Pro Plus",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/pro.plus.txt",
-          "count": 511614
+          "count": 511816
         },
         {
           "provider": "BlocklistProject - Ads",
@@ -55,13 +55,13 @@
     },
     {
       "name": "balanced",
-      "domains": 678092,
+      "domains": 678188,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/balanced",
       "sources": [
         {
           "provider": "Hagezi Multi-Normal hosts",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/multi.txt",
-          "count": 349131
+          "count": 349217
         },
         {
           "provider": "1Hosts Lite",
@@ -97,13 +97,13 @@
     },
     {
       "name": "default",
-      "domains": 916044,
+      "domains": 916244,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/default",
       "sources": [
         {
           "provider": "Hagezi Pro",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/pro.txt",
-          "count": 465699
+          "count": 465869
         },
         {
           "provider": "BlocklistProject - Ads",
@@ -144,13 +144,13 @@
     },
     {
       "name": "lite",
-      "domains": 243734,
+      "domains": 243724,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/lite",
       "sources": [
         {
           "provider": "Hagezi Light hosts",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/light.txt",
-          "count": 159144
+          "count": 159134
         },
         {
           "provider": "StevenBlack Unified hosts",
@@ -231,23 +231,23 @@
     },
     {
       "name": "malware",
-      "domains": 1046407,
+      "domains": 1049277,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/blocklists/malware",
       "sources": [
         {
           "provider": "Hagezi Threat Intelligence Feed",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/tif.txt",
-          "count": 959795
+          "count": 963001
         },
         {
           "provider": "TweetFeed Blocklist",
           "url": "https://api.tweetfeed.live/v1/blocklist/hosts.txt",
-          "count": 2664
+          "count": 2668
         },
         {
           "provider": "Phishing Army (Anti-Phishing blocklist)",
           "url": "https://phishing.army/download/phishing-army-hosts.txt",
-          "count": 150980
+          "count": 150794
         }
       ]
     },
