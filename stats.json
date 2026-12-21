@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-21T12:06:50Z",
+  "generated_at": "2026-12-21T14:10:49Z",
   "profiles": [
     {
       "name": "aggressive",
-      "domains": 1080967,
+      "domains": 1080974,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/aggressive",
       "sources": [
         {
           "provider": "Hagezi Pro Plus",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/pro.plus.txt",
-          "count": 530929
+          "count": 530894
         },
         {
           "provider": "BlocklistProject - Ads",
@@ -236,7 +236,7 @@
     },
     {
       "name": "malware",
-      "domains": 1069910,
+      "domains": 1070023,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/blocklists/malware",
       "sources": [
         {
@@ -247,12 +247,12 @@
         {
           "provider": "TweetFeed Blocklist",
           "url": "https://api.tweetfeed.live/v1/blocklist/hosts.txt",
-          "count": 2616
+          "count": 2649
         },
         {
           "provider": "Phishing Army (Anti-Phishing blocklist)",
           "url": "https://phishing.army/download/phishing-army-hosts.txt",
-          "count": 149456
+          "count": 149462
         }
       ]
     },
