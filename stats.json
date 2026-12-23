@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-22T22:44:04Z",
+  "generated_at": "2026-12-23T04:43:15Z",
   "profiles": [
     {
       "name": "aggressive",
-      "domains": 1080280,
+      "domains": 1080340,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/aggressive",
       "sources": [
         {
           "provider": "Hagezi Pro Plus",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/pro.plus.txt",
-          "count": 530144
+          "count": 529984
         },
         {
           "provider": "BlocklistProject - Ads",
@@ -55,13 +55,13 @@
     },
     {
       "name": "balanced",
-      "domains": 707330,
+      "domains": 707427,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/balanced",
       "sources": [
         {
           "provider": "Hagezi Multi-Normal hosts",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/multi.txt",
-          "count": 383433
+          "count": 383395
         },
         {
           "provider": "1Hosts Lite",
@@ -97,13 +97,13 @@
     },
     {
       "name": "default",
-      "domains": 920177,
+      "domains": 920150,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/default",
       "sources": [
         {
           "provider": "Hagezi Pro",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/pro.txt",
-          "count": 469136
+          "count": 468931
         },
         {
           "provider": "BlocklistProject - Ads",
@@ -144,13 +144,13 @@
     },
     {
       "name": "lite",
-      "domains": 256838,
+      "domains": 256703,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/lite",
       "sources": [
         {
           "provider": "Hagezi Light hosts",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/light.txt",
-          "count": 173217
+          "count": 173067
         },
         {
           "provider": "StevenBlack Unified hosts",
@@ -173,7 +173,7 @@
   "blocklists": [
     {
       "name": "porn",
-      "domains": 266569,
+      "domains": 267230,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/blocklists/porn",
       "sources": [
         {
@@ -189,7 +189,7 @@
         {
           "provider": "NetAPI Adult Websites (strict)",
           "url": "https://netapi.com/api2/netapi-adult-strict-hosts.txt",
-          "count": 163338
+          "count": 164036
         }
       ]
     },
@@ -236,23 +236,23 @@
     },
     {
       "name": "malware",
-      "domains": 1066714,
+      "domains": 1066604,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/blocklists/malware",
       "sources": [
         {
           "provider": "Hagezi Threat Intelligence Feed",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/tif.txt",
-          "count": 981154
+          "count": 980822
         },
         {
           "provider": "TweetFeed Blocklist",
           "url": "https://api.tweetfeed.live/v1/blocklist/hosts.txt",
-          "count": 2733
+          "count": 2703
         },
         {
           "provider": "Phishing Army (Anti-Phishing blocklist)",
           "url": "https://phishing.army/download/phishing-army-hosts.txt",
-          "count": 148933
+          "count": 148820
         }
       ]
     },
