@@ -1,0 +1,11 @@
+# Aggressive Profile Hosts Sources
+# DESC: Hardcore Fortress-level protection, may block some legitimate services.
+https://hagezi-mirror.dnsbunker.org/hosts/pro.plus.txt # Hagezi Pro Plus
+https://blocklistproject.github.io/Lists/ads.txt # BlocklistProject - Ads
+https://badmojr.github.io/1Hosts/Lite/hosts.txt # 1Hosts Lite
+https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardDNS.txt # Adguard DNS
+https://blocklistproject.github.io/Lists/redirect.txt # BlocklistProject - Malicious Redirects
+https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts # StevenBlack Unified hosts
+https://hosts.rem01gaming.dev/adblock # Rem01Gaming AdBlock
+https://raw.githubusercontent.com/r-a-y/mobile-hosts/refs/heads/master/AdguardMobileSpyware.txt # Adguard Mobile Spyware
+https://raw.githubusercontent.com/r-a-y/mobile-hosts/refs/heads/master/AdguardMobileAds.txt # Adguard Mobile Ads
