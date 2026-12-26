@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-26T12:23:58Z",
+  "generated_at": "2026-12-26T21:21:55Z",
   "profiles": [
     {
       "name": "aggressive",
-      "domains": 1094005,
+      "domains": 1088525,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/aggressive",
       "sources": [
         {
           "provider": "Hagezi Pro Plus",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/pro.plus.txt",
-          "count": 540147
+          "count": 542236
         },
         {
           "provider": "BlocklistProject - Ads",
@@ -34,7 +34,7 @@
         {
           "provider": "StevenBlack Unified hosts",
           "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
-          "count": 91942
+          "count": 86016
         },
         {
           "provider": "Rem01Gaming AdBlock",
@@ -55,13 +55,13 @@
     },
     {
       "name": "balanced",
-      "domains": 709462,
+      "domains": 703762,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/balanced",
       "sources": [
         {
           "provider": "Hagezi Multi-Normal hosts",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/multi.txt",
-          "count": 385449
+          "count": 385601
         },
         {
           "provider": "1Hosts Lite",
@@ -76,7 +76,7 @@
         {
           "provider": "StevenBlack Unified hosts",
           "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
-          "count": 91942
+          "count": 86016
         },
         {
           "provider": "Rem01Gaming AdBlock",
@@ -97,13 +97,13 @@
     },
     {
       "name": "default",
-      "domains": 925299,
+      "domains": 917931,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/default",
       "sources": [
         {
           "provider": "Hagezi Pro",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/pro.txt",
-          "count": 470976
+          "count": 471188
         },
         {
           "provider": "BlocklistProject - Ads",
@@ -123,7 +123,7 @@
         {
           "provider": "StevenBlack Unified hosts",
           "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
-          "count": 91942
+          "count": 86016
         },
         {
           "provider": "Rem01Gaming AdBlock",
@@ -144,18 +144,18 @@
     },
     {
       "name": "lite",
-      "domains": 255692,
+      "domains": 249735,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/hosts/lite",
       "sources": [
         {
           "provider": "Hagezi Light hosts",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/light.txt",
-          "count": 171989
+          "count": 171964
         },
         {
           "provider": "StevenBlack Unified hosts",
           "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
-          "count": 91942
+          "count": 86016
         },
         {
           "provider": "Adguard Mobile Spyware",
@@ -173,13 +173,13 @@
   "blocklists": [
     {
       "name": "porn",
-      "domains": 264655,
+      "domains": 264658,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/blocklists/porn",
       "sources": [
         {
           "provider": "StevenBlack Porn",
           "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/porn-only/hosts",
-          "count": 76837
+          "count": 76840
         },
         {
           "provider": "Anti-Porn HOSTS",
@@ -195,13 +195,13 @@
     },
     {
       "name": "gambling",
-      "domains": 345712,
+      "domains": 345729,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/blocklists/gambling",
       "sources": [
         {
           "provider": "StevenBlack Gambling",
           "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/gambling-only/hosts",
-          "count": 6753
+          "count": 6770
         },
         {
           "provider": "BlocklistProject Gambling",
@@ -236,23 +236,23 @@
     },
     {
       "name": "malware",
-      "domains": 1041113,
+      "domains": 1061153,
       "raw_link": "https://raw.githubusercontent.com/Re-Malwack/hosts/main/blocklists/malware",
       "sources": [
         {
           "provider": "Hagezi Threat Intelligence Feed",
           "url": "https://hagezi-mirror.dnsbunker.org/hosts/tif.txt",
-          "count": 953989
+          "count": 973999
         },
         {
           "provider": "TweetFeed Blocklist",
           "url": "https://api.tweetfeed.live/v1/blocklist/hosts.txt",
-          "count": 2769
+          "count": 2783
         },
         {
           "provider": "Phishing Army (Anti-Phishing blocklist)",
           "url": "https://phishing.army/download/phishing-army-hosts.txt",
-          "count": 147522
+          "count": 147400
         }
       ]
     },
