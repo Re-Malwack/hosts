@@ -1,0 +1,3 @@
+* text=auto eol=lf
+profiles/*.txt text eol=lf
+checksums.txt text eol=lf
