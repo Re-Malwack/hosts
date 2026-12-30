@@ -1,0 +1,10 @@
+# Default Profile Hosts Sources
+# DESC: Re-Malwack's OG Default hosts sources list
+https://hagezi-mirror.dnsbunker.org/hosts/pro.txt # Hagezi Pro
+https://blocklistproject.github.io/Lists/ads.txt # BlocklistProject - Ads
+https://badmojr.github.io/1Hosts/Lite/hosts.txt # 1Hosts Lite
+https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardDNS.txt # Adguard DNS
+https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts # StevenBlack Unified hosts
+https://hosts.rem01gaming.dev/adblock # Rem01Gaming AdBlock
+https://raw.githubusercontent.com/r-a-y/mobile-hosts/refs/heads/master/AdguardMobileSpyware.txt # Adguard Mobile Spyware
+https://raw.githubusercontent.com/r-a-y/mobile-hosts/refs/heads/master/AdguardMobileAds.txt # Adguard Mobile Ads
